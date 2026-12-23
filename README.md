@@ -1,62 +1,72 @@
-# Hi, I'm Ankit Kumar  
 
-🎓 Computer Science Engineering student at **Chandigarh University**  
-📊 CGPA: **8.26 / 10**  
-💻 Aspiring Software Engineer | Full-Stack Web Developer | DSA Enthusiast  
+# Hi, I'm Ankit Kumar 👋
 
----
+Computer Science undergraduate at Chandigarh University (CGPA: 8.26/10), passionate about building scalable backend systems, full-stack applications and AI-powered solutions.
 
-## 🚀 About Me  
-I enjoy building scalable, responsive web applications, solving data structure & algorithm problems, and using modern tools to ship clean, efficient software.  
+I enjoy solving real-world problems through software engineering, system design, API integrations and performance optimization.
 
-I focus on:
-- Writing clean and readable code  
-- Optimizing performance  
-- Following real-world development workflows  
+## Technical Skills
 
----
+- **Languages:** Java, C++, JavaScript, SQL
+- **Backend:** Spring Boot, Spring Security, Spring Data JPA, Node.js, Express.js, REST APIs, WebSockets
+- **Frontend:** React.js, Tailwind CSS, HTML, CSS
+- **Databases:** PostgreSQL, MongoDB, Redis
+- **Artificial Intelligence:** Generative AI, LLM Integration, Gemini API, Prompt Engineering
+- **Developer Tools:** Docker, Git, GitHub, Postman, Flyway
+- **Core Concepts:** DSA, OOP, DBMS, Concurrency, Automated Testing
 
-## 🔧 Tech Stack  
+## Featured Projects
 
-### 💻 Programming Languages  
-C++ · JavaScript · SQL · Java    
+### InterGuide — AI-Powered Internship Platform
 
-### 🌐 Web Technologies  
-HTML5 · CSS3 · JavaScript (ES6+) · Tailwind CSS · Responsive Web Design · Progressive Web Apps  
+A full-stack internship discovery and career preparation platform featuring application tracking, personalized recommendations, AI-powered resume generation, ATS analysis, resume-to-job matching and mock interview assistance.
 
-### ⚙️ Tools & Platforms  
-Git · GitHub · Linux · VS Code  
+**Tech Stack:** React.js, Node.js, Express.js, MongoDB, Gemini API, JWT
 
-### 🧠 Core Skills  
-Data Structures & Algorithms · Full-Stack Development · REST APIs · Web Performance Optimization · Debugging · Version Control · AI-Assisted Development  
+[Source Code](https://github.com/AnkitIn-Code/Interguide-Internship) | [Live Demo](https://internship.w-3b.tech/)
 
----
+### DevType 2.0 — Real-Time Multiplayer Typing Platform
 
-## 🚀 Projects  
+An interactive typing platform featuring multiplayer races, leaderboards, AI-powered coding exercises, XP rewards and spaced repetition.
 
-### 🔹 AI-Powered Internship Recommendation & Resume Analysis System  
-- Built a full-stack application using **NLP & LLM APIs** to analyze resumes and recommend internships  
-- Implemented dynamic skill profiling with frontend-backend integration  
-- Delivered personalized career insights  
+- Tested 500 simulated players across 250 rooms with p95 update latency below 209 ms.
+- Improved leaderboard throughput from 51 to 132 requests per second in local benchmarks.
 
----
+**Tech Stack:** Java 21, Spring Boot, React.js, PostgreSQL, WebSockets, Flyway
 
-### 🔹 Disaster Prediction System  
-- Developed a full-stack app with integrated ML model using real-time weather API  
-- Built system to predict disaster probability with uncertainty analysis  
-- Designed both frontend and backend for real-time user interaction  
+[Source Code](https://github.com/AnkitIn-Code/Devtype2.0) | [Live Demo](https://devtype2-0.vercel.app/)
 
----
+### CineBook — Distributed Movie Ticket Booking System
 
-## 🌱 Currently Working On  
-- Strengthening backend development (APIs, authentication)  
-- Improving DSA problem-solving depth  
-- Building production-level projects  
+A distributed movie ticket booking platform with microservices, real-time seat availability and concurrency-safe booking workflows.
 
----
+- Implemented Redis distributed locks and Spring transactions to prevent double bookings.
+- Tested up to 50 simultaneous requests across 27 local trials.
 
-## 📫 Connect With Me  
-📧 Email: **ankit176y@gmail.com**  
-💼 Portfolio: [portfolio-beta-sand-oja633i4ze.vercel.app](https://portfolio-beta-sand-oja633i4ze.vercel.app/)     
-💼 LinkedIn: https://www.linkedin.com/in/ankit-kumar-34404a290  
-💻 GitHub: https://github.com/AnkitIn-Code  
+**Tech Stack:** Java, Spring Boot, React.js, PostgreSQL, Redis, Kafka, WebSockets, Docker
+
+[Source Code](https://github.com/AnkitIn-Code/ticketbookingapplication) | [Live Demo](https://ticketbookingapplication-three.vercel.app/)
+
+## Professional Experience
+
+**Frontend Developer Intern — Edu Revamp Infotech Private Limited**
+
+May 2025 – July 2025
+
+- Developed a React-based seller inventory management dashboard.
+- Tested product workflows with 50,000 sample records.
+- Improved desktop Lighthouse performance score from 81 to 100.
+- Passed all 24 automated tests.
+
+## Currently Exploring
+
+- Agentic AI and LLM-powered applications
+- System Design and Distributed Systems
+- Scalable Backend Architecture
+- Data Structures and Algorithms
+
+## Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/ankit-kumar-34404a290)
+- [GitHub](https://github.com/AnkitIn-Code)
+- Email: ankit176y@gmail.com
